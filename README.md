@@ -33,4 +33,4 @@ A single-page, self-contained infographic of the December 2026 wave of cyber bre
 
 Open `index.html` in a browser — no build step, no dependencies (one Google Fonts link with system fallbacks). The page is complete without JavaScript; animation/count-up is a progressive enhancement.
 
-Published via GitHub Pages: `https://<user>.github.io/aussie-breach-tracker/` (once enabled).
+Repo: https://github.com/thedavidjpeters/aussie-breach-tracker · Live page: https://thedavidjpeters.github.io/aussie-breach-tracker/ (turn on in Settings → Pages → Deploy from a branch → `main` → `/ (root)`).
